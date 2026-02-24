@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: gestion-scolarite
+  config:
+    import: configserver:http://localhost:8088
+# Creation de branche a utiliser comme label
+server:
+  port: 9100
+# Creation de tag a utiliser comme version du logiciel (v1.0)
+
+eureka:
+  client:
+    server-url:
+      defaultZone: http://localhost:8761/eureka, server2
